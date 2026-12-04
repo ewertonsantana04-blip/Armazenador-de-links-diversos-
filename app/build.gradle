@@ -3,7 +3,7 @@ android {
     namespace 'com.exemplo.meuslinks'
     compileSdk 34
     defaultConfig {
-        applicationId 'com.exemplo.meuslinks'
+        applicationId 'com.exemplo.meuslinks.v2'
         minSdk 26
         targetSdk 34
         versionCode 1
