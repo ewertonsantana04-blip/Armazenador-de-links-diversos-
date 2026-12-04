@@ -1,0 +1,15 @@
+COMO GERAR O APK
+
+Opção 1 - Android Studio (computador)
+1. Extraia o zip e abra a pasta MeusLinks no Android Studio.
+2. Aguarde a sincronização do Gradle.
+3. Menu Build > Build APK(s).
+4. APK em app/build/outputs/apk/debug/
+
+Opção 2 - GitHub (sem instalar nada)
+1. Crie um repositório e envie o CONTEÚDO da pasta MeusLinks (extraído),
+   incluindo a pasta oculta .github.
+2. Abra a aba Actions > Gerar APK e aguarde terminar.
+3. Baixe o arquivo MeusLinks-apk e extraia o app-debug.apk.
+
+No celular: permita instalar de fontes desconhecidas.
